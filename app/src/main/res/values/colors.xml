@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_dark">#045D5D</color>
+    <color name="primary_accent">#00B7B0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_soft">#F8F9FA</color>
+
+    <color name="text_main">#1A1C1E</color>
+    <color name="text_secondary">#5C5F62</color>
+    <color name="divider">#E0E0E0</color>
+
+    <color name="black">#1A1C1E</color> <color name="grey">#757575</color>
+    <color name="status_menunggu">#F57C00</color>
+    <color name="status_diproses">#0288D1</color>
+    <color name="status_selesai">#388E3C</color>
+    <color name="status_ditolak">#D32F2F</color>
+</resources>
